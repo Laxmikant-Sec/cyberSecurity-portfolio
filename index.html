@@ -174,6 +174,25 @@ footer{background:#050b12}
 @media(max-width:800px){nav{min-height:72px}.hero{min-height:unset;padding:48px 0}.hero-content{grid-template-columns:1fr;gap:26px}.hero-copy{padding:0}.hero-console{max-width:520px;width:100%}.shield-stage{height:185px}h1{font-size:clamp(3.2rem,10vw,6rem)}.intro{max-width:680px}}
 @media(max-width:650px){#projects .grid{grid-template-columns:1fr}.hero{padding:36px 0}.navlinks a{padding:12px}.section-title{font-size:2rem}section{padding:48px 0}.card{padding:20px}.hero-console{padding:18px}.btn{padding:12px 18px}.lab-diagram{padding:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Globe hero and project illustration */
+.hero{min-height:650px;display:flex;align-items:center;padding:76px 0;background:#05101d url("assets/lscyber-globe.webp") center right/cover no-repeat}
+.hero:before{background:linear-gradient(90deg,rgba(5,13,23,.95) 0%,rgba(5,13,23,.86) 30%,rgba(5,13,23,.46) 53%,rgba(5,13,23,.04) 80%),linear-gradient(0deg,#070e17 0%,transparent 22%);mask-image:none}
+.hero-content{display:block;position:relative}
+.hero-copy{max-width:600px;padding:0}
+.hero h1{text-shadow:0 3px 22px #00101e99}
+.hero .intro{color:#c8d7e5;text-shadow:0 2px 12px #0008}
+.hero-tagline{font-size:1rem;font-weight:750;letter-spacing:.06em;color:var(--accent);margin:0 0 16px}
+.hero-quicklinks{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:22px;font-size:.9rem;color:#d1e8f5}
+.hero-quicklinks a{padding:8px 0;border-bottom:1px solid #55dcff66}
+.hero-quicklinks a:hover{color:var(--accent)}
+.project-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:48px;margin-bottom:36px}
+.project-intro .section-copy{margin-bottom:0}
+.project-visual{margin:0;position:relative}
+.project-visual img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid #29455e;border-radius:14px;box-shadow:0 16px 50px #0004}
+.project-visual figcaption{color:var(--muted);font-size:.75rem;margin-top:8px;text-align:right}
+@media(max-width:800px){.hero{min-height:600px;padding:62px 0;background-position:66% center}.hero:before{background:linear-gradient(90deg,#050d17f2,#050d17a6 65%,#050d1755),linear-gradient(0deg,#070e17,transparent 28%)}.project-intro{grid-template-columns:1fr;gap:24px}.project-visual{max-width:640px}}
+@media(max-width:650px){.hero{min-height:0;padding:60px 0;background-position:68% center}.hero:before{background:linear-gradient(90deg,#050d17ee,#050d17b3),linear-gradient(0deg,#070e17,transparent 25%)}.hero-quicklinks{gap:6px 18px}.project-intro{margin-bottom:26px}}
 </style>
 </head>
 <body>
@@ -215,22 +234,17 @@ footer{background:#050b12}
       <div class="eyebrow">LS CYBER <span class="eyebrow-sep">/</span> WINNIPEG, MB</div>
       <h1>Laxmikant <span>Sharma</span></h1>
       <div class="subtitle">Cyber &amp; Cloud Security Professional</div>
+      <p class="hero-tagline">Detect. Defend. Protect.</p>
       <p class="intro">Cyber &amp; Cloud Security Professional graduate with hands-on experience in security monitoring, incident detection, network defense, and infrastructure administration. Built and secured a multi-system home lab integrating pfSense, Proxmox, Wazuh, Splunk, Microsoft Sentinel, and Active Directory. Actively pursuing opportunities in SOC analysis, cybersecurity, and IT infrastructure.</p>
       <div class="cta">
         <a class="btn primary" href="#projects">View My Projects</a>
         <a class="btn secondary" href="functional-resume.html">View Resume</a>
       </div>
+      <div class="hero-quicklinks">
+        <a href="#homelab">Explore Home Lab ↗</a>
+        <a href="#certifications">Certifications &amp; Training ↗</a>
       </div>
-      <aside class="hero-console" aria-label="Explore LS Cyber">
-        <div class="console-head"><span>THE DIGITAL GUARDIAN</span></div>
-        <div class="shield-stage"><div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div><img src="assets/ls-shield-logo.png" alt="LS Cyber shield"></div>
-        <div class="console-tagline">Detect. Defend. Protect.</div>
-        <div class="console-links">
-          <a href="#projects"><span>PROJECTS</span><strong>Security engineering &amp; detection</strong><b aria-hidden="true">↗</b></a>
-          <a href="#homelab"><span>HOME LAB</span><strong>Network &amp; infrastructure</strong><b aria-hidden="true">↗</b></a>
-          <a href="#certifications"><span>CREDENTIALS</span><strong>Certifications &amp; training</strong><b aria-hidden="true">↗</b></a>
-        </div>
-      </aside>
+      </div>
     </div>
   </section>
 
@@ -241,8 +255,14 @@ footer{background:#050b12}
   <section id="projects">
     <div class="wrap">
       
-      <h2 class="section-title">Hands-on cybersecurity projects</h2>
-      <p class="section-copy">Practical projects focused on network defense, monitoring, cloud integration, Linux administration, and virtualization.</p>
+      <div class="project-intro">
+        <div><h2 class="section-title">Hands-on cybersecurity projects</h2>
+      <p class="section-copy">Practical projects focused on network defense, monitoring, cloud integration, Linux administration, and virtualization.</p></div>
+        <figure class="project-visual">
+          <img src="assets/lscyber-projects.webp" alt="Illustration of a laptop displaying a cybersecurity dashboard in a server room" width="1100" height="619" loading="lazy" decoding="async">
+          <figcaption>Illustrative security dashboard</figcaption>
+        </figure>
+      </div>
       <div class="grid">
         <article class="card project-card"><h3>pfSense Network Segmentation</h3><p>Built a dedicated lab network, configured LAN/WAN interfaces, blocked access to the home network, preserved Internet access, and tested routing, DNS, ICMP, and firewall exceptions.</p><a class="evidence-link" href="pfsense-firewall-rules.png" target="_blank" rel="noopener">View Evidence ↗</a></article>
         <article class="card project-card"><h3>Wazuh SIEM Deployment</h3><p>Deployed Wazuh on Ubuntu, enrolled Windows and Ubuntu agents, resolved agent registration issues, monitored file integrity, UFW logs, disk use, listening ports, and login history.</p><a class="evidence-link" href="wazuh-siem-deployment.html">View Project ↗</a></article>
