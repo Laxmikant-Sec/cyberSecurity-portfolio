@@ -109,7 +109,72 @@
   }
 }
 
-  </style>
+  
+/* LS Cyber portfolio refresh — review branch */
+:root{--bg:#070e17;--panel:#101c28;--panel2:#0d1722;--text:#f1f6ff;--muted:#a8bbce;--accent:#55dcff;--accent2:#81f1cd;--border:#24374a;--shadow:0 12px 36px #0003}
+body{background:var(--bg);font-family:Inter,Segoe UI,Arial,sans-serif}
+.wrap{width:min(1240px,92%)}
+header{background:#080f18ee;backdrop-filter:blur(18px)}
+nav{min-height:80px;gap:20px}
+.brand{display:flex;align-items:center;gap:9px;flex:none}
+.brand img{object-fit:contain;display:block}
+.brand-word{color:var(--text)!important;font-size:1.15rem;letter-spacing:1.4px;font-weight:900}
+.brand-word span{color:var(--accent)}
+.navlinks{gap:19px;font-size:.91rem}
+.navlinks a{padding:10px 0}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent2);outline-offset:5px}
+.hero{min-height:670px;display:block;text-align:left;position:relative;overflow:hidden;border-bottom:1px solid var(--border);background:radial-gradient(ellipse at 78% 42%,#13304a 0%,transparent 54%),linear-gradient(145deg,#080f18,#0a1928 75%,#08131f)}
+.hero:before{background-image:linear-gradient(#55dcff09 1px,transparent 1px),linear-gradient(90deg,#55dcff09 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to right,transparent,#000)}
+.hero-content{max-width:none;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px;align-items:center;padding:0}
+.hero-copy{padding:20px 0}
+.eyebrow{font-family:Consolas,monospace;font-size:.82rem;letter-spacing:.16em;font-weight:700}
+.eyebrow-sep{color:var(--muted);margin:0 .35em}
+h1{font-size:clamp(3.5rem,6.8vw,6.8rem);letter-spacing:-.065em;line-height:.92;margin:.25em 0}
+h1 span{display:block;color:var(--accent)}
+.subtitle{font-size:clamp(1.1rem,2.4vw,1.65rem);font-weight:650;color:#edf7ff}
+.intro{margin:0;max-width:570px;font-size:1rem;line-height:1.8}
+.cta{justify-content:flex-start;gap:12px;margin-top:30px}
+.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;border-radius:7px;transition:background .2s,border .2s,transform .2s}
+.btn.primary{background:var(--accent);color:#07121d}
+.btn.secondary{background:#101e2c;border-color:#354e64;color:var(--text)}
+.btn:hover{border-color:var(--accent)}
+.hero-console{border:1px solid #36576b;background:linear-gradient(145deg,#121f2d,#0a1320);box-shadow:0 22px 80px #0005;position:relative;border-radius:16px;padding:22px;overflow:hidden}
+.console-head{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:700 .75rem Consolas,monospace;letter-spacing:.13em;border-bottom:1px solid var(--border);padding-bottom:12px}
+.console-mark{font-size:1.3rem;color:var(--accent)}
+.shield-stage{height:220px;display:grid;place-items:center;isolation:isolate;position:relative;background:radial-gradient(circle,#55dcff1d,transparent 67%);overflow:hidden}
+.shield-stage img{width:148px;height:148px;object-fit:contain;position:relative;filter:drop-shadow(0 0 24px #55dcff35)}
+.orbit{border:1px solid #55dcff40;border-radius:50%;width:198px;height:198px;position:absolute;pointer-events:none}
+.orbit-inner{width:174px;height:174px;border-style:dashed;animation:orbit-turn 45s linear infinite}
+@keyframes orbit-turn{to{transform:rotate(360deg)}}
+.console-tagline{text-align:center;font-size:1.13rem;font-weight:700;letter-spacing:.025em;margin:0 0 18px}
+.console-links{display:grid;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.console-links a{display:grid;grid-template-columns:1fr auto;gap:3px 10px;padding:12px;background:#101c28;transition:background .2s}
+.console-links a:hover{background:#21394b}
+.console-links span{font:700 .7rem Consolas,monospace;color:var(--accent);letter-spacing:.07em}
+.console-links strong{font-size:.92rem;grid-row:2;line-height:1.4}
+.console-links b{grid-row:1/3;grid-column:2;align-self:center;color:var(--accent);font-size:1.1rem}
+section{padding:74px 0;scroll-margin-top:90px}
+.section-title{font-size:clamp(1.85rem,3.5vw,2.9rem);letter-spacing:-.035em;line-height:1.15;margin-bottom:16px}
+.section-copy{margin-bottom:30px}
+#projects,#achievements{background:#0b1520}
+#projects .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:linear-gradient(145deg,#132131,#0c1824);border-radius:12px;padding:25px;box-shadow:none}
+.card h3{letter-spacing:-.015em;line-height:1.3}
+.project-card{min-height:190px;display:flex;flex-direction:column;align-items:flex-start;transition:border-color .2s,transform .2s}
+.project-card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.project-card p{margin-top:0}
+.project-card:after{height:2px;background:linear-gradient(90deg,var(--accent),transparent)}
+.project-card .evidence-link,.project-card .project-link{margin-top:auto;color:var(--accent);font-weight:700;display:inline-flex;padding:10px 0}
+.cert-link,.contact-links a{padding:8px 0}
+.lab-diagram{border-radius:16px;padding:26px;background:#0c1a27}
+.lab-diagram details{background:#132333}
+.achievement .dot{width:8px;height:8px}
+footer{background:#050b12}
+@media(max-width:1050px){.navlinks{gap:11px;font-size:.83rem}.hero-content{gap:30px}}
+@media(max-width:800px){nav{min-height:72px}.hero{min-height:unset;padding:48px 0}.hero-content{grid-template-columns:1fr;gap:26px}.hero-copy{padding:0}.hero-console{max-width:520px;width:100%}.shield-stage{height:185px}h1{font-size:clamp(3.2rem,10vw,6rem)}.intro{max-width:680px}}
+@media(max-width:650px){#projects .grid{grid-template-columns:1fr}.hero{padding:36px 0}.navlinks a{padding:12px}.section-title{font-size:2rem}section{padding:48px 0}.card{padding:20px}.hero-console{padding:18px}.btn{padding:12px 18px}.lab-diagram{padding:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 <header>
@@ -118,7 +183,7 @@
       <a class="brand" href="#about" aria-label="Back to top">
   <img src="assets/ls-shield-logo.png"
        alt="LS Cybersecurity Logo"
-       style="width:50px;height:50px;object-fit:contain;display:block;">
+       width="46" height="46"><span class="brand-word">LS<span>CYBER</span></span>
 </a>
       
 <button class="menu-toggle" type="button"
@@ -146,23 +211,142 @@
 
 <main>
   <section id="about" class="hero">
-    <div class="wrap hero-content">
-      <div class="eyebrow">&gt; Cyber & Cloud Security Professional</div>
+    <div class="wrap hero-content"><div class="hero-copy">
+      <div class="eyebrow">LS CYBER <span class="eyebrow-sep">/</span> WINNIPEG, MB</div>
       <h1>Laxmikant <span>Sharma</span></h1>
-      <div class="subtitle">Cybersecurity • Network Defense • Cloud Security • SIEM • Winnipeg, Manitoba</div>
+      <div class="subtitle">Cyber &amp; Cloud Security Professional</div>
       <p class="intro">Cyber &amp; Cloud Security Professional graduate with hands-on experience in security monitoring, incident detection, network defense, and infrastructure administration. Built and secured a multi-system home lab integrating pfSense, Proxmox, Wazuh, Splunk, Microsoft Sentinel, and Active Directory. Actively pursuing opportunities in SOC analysis, cybersecurity, and IT infrastructure.</p>
       <div class="cta">
         <a class="btn primary" href="#projects">View My Projects</a>
-        <a class="btn secondary" href="#certifications">View Certifications</a>
         <a class="btn secondary" href="functional-resume.html">View Resume</a>
-        <a class="btn secondary" href="#homelab">Explore My Home Lab</a>
       </div>
+      </div>
+      <aside class="hero-console" aria-label="Explore LS Cyber">
+        <div class="console-head"><span>THE DIGITAL GUARDIAN</span></div>
+        <div class="shield-stage"><div class="orbit orbit-outer"></div><div class="orbit orbit-inner"></div><img src="assets/ls-shield-logo.png" alt="LS Cyber shield"></div>
+        <div class="console-tagline">Detect. Defend. Protect.</div>
+        <div class="console-links">
+          <a href="#projects"><span>PROJECTS</span><strong>Security engineering &amp; detection</strong><b aria-hidden="true">↗</b></a>
+          <a href="#homelab"><span>HOME LAB</span><strong>Network &amp; infrastructure</strong><b aria-hidden="true">↗</b></a>
+          <a href="#certifications"><span>CREDENTIALS</span><strong>Certifications &amp; training</strong><b aria-hidden="true">↗</b></a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+
+
+
+
+  <section id="projects">
+    <div class="wrap">
+      
+      <h2 class="section-title">Hands-on cybersecurity projects</h2>
+      <p class="section-copy">Practical projects focused on network defense, monitoring, cloud integration, Linux administration, and virtualization.</p>
+      <div class="grid">
+        <article class="card project-card"><h3>pfSense Network Segmentation</h3><p>Built a dedicated lab network, configured LAN/WAN interfaces, blocked access to the home network, preserved Internet access, and tested routing, DNS, ICMP, and firewall exceptions.</p><a class="evidence-link" href="pfsense-firewall-rules.png" target="_blank" rel="noopener">View Evidence ↗</a></article>
+        <article class="card project-card"><h3>Wazuh SIEM Deployment</h3><p>Deployed Wazuh on Ubuntu, enrolled Windows and Ubuntu agents, resolved agent registration issues, monitored file integrity, UFW logs, disk use, listening ports, and login history.</p><a class="evidence-link" href="wazuh-siem-deployment.html">View Project ↗</a></article>
+        <article class="card project-card"><h3>Azure Arc Hybrid Management</h3><p>Connected a Linux server to Azure using Azure Arc, verified heartbeat and cloud connectivity, and worked with connected-machine monitoring components.</p><a class="evidence-link" href="azure-arc-hybrid-management.html">View Project ↗</a></article>
+        <article class="card project-card"><h3>Microsoft Sentinel</h3><p>Created a Microsoft Sentinel environment for cloud-based SIEM practice, security monitoring, log collection, analytics, and threat-detection workflows.</p></article>
+        <article class="card project-card"><h3>Kali & Linux Security</h3><p>Configured Kali and Ubuntu systems for secure administration, SSH, UFW firewall controls, static networking, remote access, and troubleshooting inside the lab.</p></article>
+        <article class="card project-card"><h3>Proxmox + Wazuh Active Directory Lab</h3><p>Built a Proxmox cybersecurity lab with Windows Server 2022, Active Directory, Wazuh SIEM/XDR, Ubuntu and Kali. Validated privileged Domain Admins membership monitoring with Windows Security Event IDs 4728 and 4729, including controlled add/remove testing and SOC-style investigation.</p><a href="proxmox-wazuh-ad.html" class="project-link">View Evidence ↗</a></article>
+        <article class="card project-card"><h3>Microsoft 365 Email Security Monitoring</h3><p>Connected personal Outlook to Microsoft Graph with a Python/MSAL monitor, message deduplication, five-minute systemd scheduling, and Wazuh JSON ingestion. Created rules 100500, 100501, and 100502; verified a real Gmail-to-Outlook phishing-style test in Threat Hunting.</p><a href="m365-email-security.html" class="evidence-link">View Evidence ↗</a></article>
+<article class="card project-card">
+  
+  <h3>Kali–Wazuh SSH Detection and Defense</h3>
+  <p>Tested controlled SSH authentication failures on a dedicated Proxmox lab network. Verified custom Wazuh rule 100510 in the manager logs and dashboard, disabled password authentication for the test account, confirmed management access, and removed the temporary firewall allowance.</p>
+  <a href="kali-wazuh-ssh-lab.html" class="evidence-link">View Project ↗</a>
+</article>
+<article class="card project-card">
+  
+  <h3>Ansible Infrastructure Health Monitoring</h3>
+  <p>Built and tested Ansible playbooks on Ubuntu Server
+  in a Proxmox home lab to automate disk, memory, swap,
+  and CPU information checks. Combined six tasks into
+  a reusable health-check playbook, verified successful
+  execution, and documented the project using Git
+  and GitHub.</p>
+  <a href="https://github.com/Laxmikant-Sec/ansible-infrastructure-health-monitoring"
+     class="evidence-link"
+     target="_blank"
+     rel="noopener noreferrer">View Project ↗</a>
+</article>
+<article class="card project-card">
+ 
+ <h3>TP-Link Archer BE230 Recovery &amp; pfSense Kea DHCP Migration</h3>
+ <p>Restored access-point management by diagnosing incorrect static IP, gateway, and DNS settings without performing a factory reset. Migrated pfSense CE 2.9.0 from ISC DHCP to Kea DHCP, verified network connectivity, and preserved access to home-lab devices.</p>
+ <a href="archer-kea-network-recovery.html" class="evidence-link">View Project ↗</a>
+</article>       
+      </div>
+    </div>
+  </section>
+
+  <section id="homelab">
+    <div class="wrap">
+      
+      <h2 class="section-title">Cybersecurity lab architecture</h2>
+      <p class="section-copy">A segmented wireless home-lab environment used for firewall administration, SIEM, Linux and Windows systems, cloud integration, and troubleshooting.</p>
+      
+<div class="lab-diagram" style="font-family:inherit;white-space:normal;text-align:center;">
+  <div style="padding:20px;border:1px solid #1d7fff;border-radius:12px;">
+    <h3>🌐 Internet &amp; Home Network</h3>
+    <p>Internet connectivity through the home network</p>
+  </div>
+
+  <div style="font-size:28px;color:#11d7ff;padding:12px;">↓</div>
+
+  <div style="padding:20px;border:1px solid #11d7ff;border-radius:12px;">
+    <h3>🛡️ pfSense Firewall</h3>
+    <p>Network segmentation • Firewall rules • Traffic control</p>
+  </div>
+
+  <div style="font-size:28px;color:#11d7ff;padding:12px;">↓</div>
+
+  <div style="padding:20px;border:1px solid #35536b;border-radius:12px;">
+    <h3>🔐 Isolated Cybersecurity Lab</h3>
+    <p>TP-Link Access Point • Windows 11 • Security Workstations</p>
+  </div>
+
+  <div style="font-size:28px;color:#11d7ff;padding:12px;">↓</div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;">
+    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
+      <summary style="cursor:pointer;font-weight:bold;">🖥️ Proxmox</summary>
+      <p>Virtualization platform hosting the lab servers.</p>
+    </details>
+    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
+      <summary style="cursor:pointer;font-weight:bold;">🛡️ Wazuh SIEM</summary>
+      <p>Security event monitoring, detection, and alerting.</p>
+    </details>
+    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
+      <summary style="cursor:pointer;font-weight:bold;">🪟 Windows Server</summary>
+      <p>Active Directory, authentication, and DNS.</p>
+    </details>
+    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
+      <summary style="cursor:pointer;font-weight:bold;">🐧 Ubuntu &amp; Ansible</summary>
+      <p>Linux administration and infrastructure automation.</p>
+    </details>
+    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
+      <summary style="cursor:pointer;font-weight:bold;">💻 Kali Linux</summary>
+      <p>Controlled cybersecurity testing and learning.</p>
+    </details>
+    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
+      <summary style="cursor:pointer;font-weight:bold;">☁️ Cloud &amp; Security Tools</summary>
+      <p>Azure Arc, Microsoft Sentinel, and Splunk integrations.</p>
+    </details>
+  </div>
+
+  <p style="margin-top:20px;font-size:14px;opacity:.8;">
+    Illustrative lab architecture. Select a system to learn more.
+  </p>
+</div>
+
     </div>
   </section>
 
   <section id="certifications">
     <div class="wrap">
-      <div class="section-kicker">// Certifications & Training</div>
+      
       <h2 class="section-title">Certifications & professional learning</h2>
       <p class="section-copy">Verified credentials and course-completion certificates. Formal certifications are identified separately from training and eLearning completions.</p>
 
@@ -308,7 +492,7 @@
 
   <section id="skills">
     <div class="wrap">
-      <div class="section-kicker">// Skills</div>
+      
       <h2 class="section-title">Security technologies</h2>
       <div class="pillbox">
         <span class="pill">pfSense</span><span class="pill">Wazuh</span><span class="pill">Microsoft Sentinel</span><span class="pill">Azure Arc</span><span class="pill">Splunk</span><span class="pill">Windows 11</span><span class="pill">Windows Server 2022</span><span class="pill">Ubuntu Server</span><span class="pill">Kali Linux</span><span class="pill">PowerShell</span><span class="pill">SSH</span><span class="pill">UFW</span><span class="pill">TCP/IP</span><span class="pill">DNS</span><span class="pill">DHCP</span><span class="pill">ICMP</span><span class="pill">Network Segmentation</span><span class="pill">Firewall Rules</span><span class="pill">VMware Fusion</span><span class="pill">Proxmox VE</span><span class="pill">SIEM</span><span class="pill">Threat Detection</span>
@@ -316,115 +500,9 @@
     </div>
   </section>
 
-  <section id="projects">
-    <div class="wrap">
-      <div class="section-kicker">// Projects</div>
-      <h2 class="section-title">Hands-on cybersecurity projects</h2>
-      <p class="section-copy">Practical projects focused on network defense, monitoring, cloud integration, Linux administration, and virtualization.</p>
-      <div class="grid">
-        <article class="card project-card"><div class="project-meta">PROJECT 01</div><h3>pfSense Network Segmentation</h3><p>Built a dedicated lab network, configured LAN/WAN interfaces, blocked access to the home network, preserved Internet access, and tested routing, DNS, ICMP, and firewall exceptions.</p><a class="evidence-link" href="pfsense-firewall-rules.png" target="_blank" rel="noopener">View Evidence ↗</a></article>
-        <article class="card project-card"><div class="project-meta">PROJECT 02</div><h3>Wazuh SIEM Deployment</h3><p>Deployed Wazuh on Ubuntu, enrolled Windows and Ubuntu agents, resolved agent registration issues, monitored file integrity, UFW logs, disk use, listening ports, and login history.</p><a class="evidence-link" href="wazuh-siem-deployment.html">View Project ↗</a></article>
-        <article class="card project-card"><div class="project-meta">PROJECT 03</div><h3>Azure Arc Hybrid Management</h3><p>Connected a Linux server to Azure using Azure Arc, verified heartbeat and cloud connectivity, and worked with connected-machine monitoring components.</p><a class="evidence-link" href="azure-arc-hybrid-management.html">View Project ↗</a></article>
-        <article class="card project-card"><div class="project-meta">PROJECT 04</div><h3>Microsoft Sentinel</h3><p>Created a Microsoft Sentinel environment for cloud-based SIEM practice, security monitoring, log collection, analytics, and threat-detection workflows.</p></article>
-        <article class="card project-card"><div class="project-meta">PROJECT 05</div><h3>Kali & Linux Security</h3><p>Configured Kali and Ubuntu systems for secure administration, SSH, UFW firewall controls, static networking, remote access, and troubleshooting inside the lab.</p></article>
-        <article class="card project-card"><div class="project-meta">PROJECT 06</div><h3>Proxmox + Wazuh Active Directory Lab</h3><p>Built a Proxmox cybersecurity lab with Windows Server 2022, Active Directory, Wazuh SIEM/XDR, Ubuntu and Kali. Validated privileged Domain Admins membership monitoring with Windows Security Event IDs 4728 and 4729, including controlled add/remove testing and SOC-style investigation.</p><a href="proxmox-wazuh-ad.html" class="project-link">View Evidence ↗</a></article>
-        <article class="card project-card"><div class="project-meta">PROJECT 07</div><h3>Microsoft 365 Email Security Monitoring</h3><p>Connected personal Outlook to Microsoft Graph with a Python/MSAL monitor, message deduplication, five-minute systemd scheduling, and Wazuh JSON ingestion. Created rules 100500, 100501, and 100502; verified a real Gmail-to-Outlook phishing-style test in Threat Hunting.</p><a href="m365-email-security.html" class="evidence-link">View Evidence ↗</a></article>
-<article class="card project-card">
-  <div class="project-meta">PROJECT 08</div>
-  <h3>Kali–Wazuh SSH Detection and Defense</h3>
-  <p>Tested controlled SSH authentication failures on a dedicated Proxmox lab network. Verified custom Wazuh rule 100510 in the manager logs and dashboard, disabled password authentication for the test account, confirmed management access, and removed the temporary firewall allowance.</p>
-  <a href="kali-wazuh-ssh-lab.html" class="evidence-link">View Project ↗</a>
-</article>
-<article class="card project-card">
-  <div class="project-meta">PROJECT 09</div>
-  <h3>Ansible Infrastructure Health Monitoring</h3>
-  <p>Built and tested Ansible playbooks on Ubuntu Server
-  in a Proxmox home lab to automate disk, memory, swap,
-  and CPU information checks. Combined six tasks into
-  a reusable health-check playbook, verified successful
-  execution, and documented the project using Git
-  and GitHub.</p>
-  <a href="https://github.com/Laxmikant-Sec/ansible-infrastructure-health-monitoring"
-     class="evidence-link"
-     target="_blank"
-     rel="noopener noreferrer">View Project ↗</a>
-</article>
-<article class="card project-card">
- <div class="project-meta">PROJECT 10</div>
- <h3>TP-Link Archer BE230 Recovery &amp; pfSense Kea DHCP Migration</h3>
- <p>Restored access-point management by diagnosing incorrect static IP, gateway, and DNS settings without performing a factory reset. Migrated pfSense CE 2.9.0 from ISC DHCP to Kea DHCP, verified network connectivity, and preserved access to home-lab devices.</p>
- <a href="archer-kea-network-recovery.html" class="evidence-link">View Project ↗</a>
-</article>       
-      </div>
-    </div>
-  </section>
-
-  <section id="homelab">
-    <div class="wrap">
-      <div class="section-kicker">// Home Lab</div>
-      <h2 class="section-title">Cybersecurity lab architecture</h2>
-      <p class="section-copy">A segmented wireless home-lab environment used for firewall administration, SIEM, Linux and Windows systems, cloud integration, and troubleshooting.</p>
-      
-<div class="lab-diagram" style="font-family:inherit;white-space:normal;text-align:center;">
-  <div style="padding:20px;border:1px solid #1d7fff;border-radius:12px;">
-    <h3>🌐 Internet &amp; Home Network</h3>
-    <p>Internet connectivity through the home network</p>
-  </div>
-
-  <div style="font-size:28px;color:#11d7ff;padding:12px;">↓</div>
-
-  <div style="padding:20px;border:1px solid #11d7ff;border-radius:12px;">
-    <h3>🛡️ pfSense Firewall</h3>
-    <p>Network segmentation • Firewall rules • Traffic control</p>
-  </div>
-
-  <div style="font-size:28px;color:#11d7ff;padding:12px;">↓</div>
-
-  <div style="padding:20px;border:1px solid #35536b;border-radius:12px;">
-    <h3>🔐 Isolated Cybersecurity Lab</h3>
-    <p>TP-Link Access Point • Windows 11 • Security Workstations</p>
-  </div>
-
-  <div style="font-size:28px;color:#11d7ff;padding:12px;">↓</div>
-
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;">
-    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
-      <summary style="cursor:pointer;font-weight:bold;">🖥️ Proxmox</summary>
-      <p>Virtualization platform hosting the lab servers.</p>
-    </details>
-    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
-      <summary style="cursor:pointer;font-weight:bold;">🛡️ Wazuh SIEM</summary>
-      <p>Security event monitoring, detection, and alerting.</p>
-    </details>
-    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
-      <summary style="cursor:pointer;font-weight:bold;">🪟 Windows Server</summary>
-      <p>Active Directory, authentication, and DNS.</p>
-    </details>
-    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
-      <summary style="cursor:pointer;font-weight:bold;">🐧 Ubuntu &amp; Ansible</summary>
-      <p>Linux administration and infrastructure automation.</p>
-    </details>
-    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
-      <summary style="cursor:pointer;font-weight:bold;">💻 Kali Linux</summary>
-      <p>Controlled cybersecurity testing and learning.</p>
-    </details>
-    <details style="border:1px solid #35536b;border-radius:12px;padding:18px;">
-      <summary style="cursor:pointer;font-weight:bold;">☁️ Cloud &amp; Security Tools</summary>
-      <p>Azure Arc, Microsoft Sentinel, and Splunk integrations.</p>
-    </details>
-  </div>
-
-  <p style="margin-top:20px;font-size:14px;opacity:.8;">
-    Illustrative lab architecture. Select a system to learn more.
-  </p>
-</div>
-
-    </div>
-  </section>
-
   <section id="achievements">
     <div class="wrap">
-      <div class="section-kicker">// Achievements</div>
+      
       <h2 class="section-title">Practical milestones</h2>
       <div class="achievements">
         <div class="card achievement"><span class="dot"></span><div><h3>Automated Email Security Monitoring</h3><p>Built and validated an Outlook → Microsoft Graph → Python/MSAL → Wazuh home-lab pipeline with five-minute monitoring, deduplication, three custom rules, and a real Gmail phishing-style test alert verified in Threat Hunting.</p></div></div>
@@ -441,7 +519,7 @@
 
   <section id="resume">
     <div class="wrap">
-      <div class="section-kicker">// Resume</div>
+      
       <h2 class="section-title">Professional resume</h2>
       <p class="section-copy">Cyber & Cloud Security Professional graduate with a three-week cybersecurity practicum at Exchange Technology Services (ETS) and hands-on experience building and administering a multi-system cybersecurity home lab.</p>
 
@@ -489,7 +567,7 @@
 
   <section id="contact">
     <div class="wrap" style="text-align:center">
-      <div class="section-kicker">// Contact</div>
+      
       <h2 class="section-title">Let's connect</h2>
       <p class="section-copy" style="margin-left:auto;margin-right:auto">Open to entry-level cybersecurity, SOC, network security, IT security, technical support, and cloud-security opportunities.</p>
       <div class="contact-links">
